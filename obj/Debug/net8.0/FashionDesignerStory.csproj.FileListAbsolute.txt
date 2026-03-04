@@ -1,0 +1,14 @@
+C:\Users\HP\Music\FashionDesignerStory\bin\Debug\net8.0\FashionDesignerStory.exe
+C:\Users\HP\Music\FashionDesignerStory\bin\Debug\net8.0\FashionDesignerStory.deps.json
+C:\Users\HP\Music\FashionDesignerStory\bin\Debug\net8.0\FashionDesignerStory.runtimeconfig.json
+C:\Users\HP\Music\FashionDesignerStory\bin\Debug\net8.0\FashionDesignerStory.dll
+C:\Users\HP\Music\FashionDesignerStory\bin\Debug\net8.0\FashionDesignerStory.pdb
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.AssemblyInfoInputs.cache
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.AssemblyInfo.cs
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.csproj.CoreCompileInputs.cache
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.dll
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\refint\FashionDesignerStory.dll
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.pdb
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.genruntimeconfig.cache
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\ref\FashionDesignerStory.dll
