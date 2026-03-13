@@ -12,3 +12,4 @@ C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\refint\FashionDesignerSt
 C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.pdb
 C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.genruntimeconfig.cache
 C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\ref\FashionDesignerStory.dll
+C:\Users\HP\Music\FashionDesignerStory\obj\Debug\net8.0\FashionDesignerStory.sourcelink.json

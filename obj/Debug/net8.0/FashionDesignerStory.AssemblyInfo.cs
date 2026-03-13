@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FashionDesignerStory")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a676cb319bae74a0c1d5594578f5814c0eee5c70")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20537cf9dc1baf30386331959fc432d91774b8be")]
 [assembly: System.Reflection.AssemblyProductAttribute("FashionDesignerStory")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FashionDesignerStory")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
